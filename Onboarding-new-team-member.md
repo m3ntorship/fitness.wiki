@@ -6,7 +6,7 @@ Please follow these steps to onboard any new team member
 - github 
   - m3ntorship [organization invitation](https://github.com/orgs/m3ntorship/people)
   - fitness project [team invitation](https://github.com/orgs/m3ntorship/teams/fitness/members)
-- Discord invitation _Please contact one of the admins_
+- Discord invitation _(Please contact one of the admins)_
 
 
 ## Enable feature branch deployment for this user
