@@ -14,7 +14,7 @@ Please follow these steps to onboard any new team member
 
 - Create a [firebase hosting user site](https://console.firebase.google.com/u/0/project/m3ntorship-fitness/hosting/main)
 _please follow the naming convention `m3-fitness-<lowercased_user_github_handler>`_
-- create two dns record as follows 
+- create two dns record with(<lowercased_user_github_handler>.fitness) as host, for example:
 ```
 {
     "host": "nilegfx.fitness",
