@@ -13,6 +13,7 @@ Please follow these steps to onboard any new team member
  _(temporary, we will automate this soon)_
 
 - Create a [firebase hosting user site](https://console.firebase.google.com/u/0/project/m3ntorship-fitness/hosting/main)
+- create custom domain on firebase `<lowercased_user_github_handler>`.fitness.m3ntorship.com
 _please follow the naming convention `m3-fitness-<lowercased_user_github_handler>`_
 - create two dns record with(`<lowercased_user_github_handler>`.fitness) as host, for example:
 ```
@@ -29,7 +30,6 @@ _please follow the naming convention `m3-fitness-<lowercased_user_github_handler
     "ttl": 300
   }
 ```
-- create custom domain on firebase `<lowercased_user_github_handler>`.fitness.m3ntorship.com
 - Add new hosting target for this user in [`.firebaserc file`](https://github.com/m3ntorship/fitness/blob/master/.firebaserc#L7) (target.hosting.<lowercased_user_github_handler>)
 ```json
 "<lowercased_user_github_handler>": ["m3-fitness-<lowercased_user_github_handler>"]
